@@ -25,7 +25,7 @@ export interface ClientProject {
 export interface LearningProject {
   slug: string;
   title: string;
-  category: "React.js" | "MERN" | "Next.js";
+  category: "React.js" | "Fullstack" | "Next.js" | "MERN";
   image: string;
   images?: string[];
   description: string;
@@ -965,6 +965,56 @@ export const LEARNING_PROJECTS: LearningProject[] = [
     demoUrl: "https://relationship-visualizer.vercel.app",
     timeline: "2024",
     role: "Frontend Developer",
+  },
+
+  {
+    slug: "gymflow",
+    title: "GymFlow – Enterprise Multi-Tenant Gym Scheduling & Membership SaaS",
+    category: "Next.js",
+    image:
+      "https://raw.githubusercontent.com/Ramjanict/GymFlow/main/frontend/public/images/gym-interior.jpg",
+    images: [
+      "https://raw.githubusercontent.com/Ramjanict/GymFlow/main/frontend/public/images/gym-interior.jpg",
+      "https://raw.githubusercontent.com/Ramjanict/GymFlow/main/frontend/public/images/weightlifting.jpg",
+      "https://raw.githubusercontent.com/Ramjanict/GymFlow/main/frontend/public/images/hiit-conditioning.jpg",
+      "https://raw.githubusercontent.com/Ramjanict/GymFlow/main/frontend/public/images/combat-boxing.jpg",
+      "https://raw.githubusercontent.com/Ramjanict/GymFlow/main/frontend/public/images/yoga-flow.jpg",
+    ],
+    description:
+      "A production-grade Multi-Tenant SaaS platform for modern gym chains and combat academies, featuring transactional row-level database concurrency locking for zero overbooking, automated waitlists, and 5 dedicated role portals.",
+    overview:
+      "GymFlow is an enterprise-scale multi-tenant SaaS platform architected for fitness studios, athletic academies, and multi-branch gym chains. Built with Next.js 14 App Router, TypeScript, Tailwind CSS, and a modular NestJS monolith deployed on Render with Neon Serverless PostgreSQL and Prisma ORM. The system enforces strict organizational multi-tenancy, transactional row-level concurrency locking (`SELECT ... FOR UPDATE`) to guarantee zero class overbookings under heavy traffic, dynamic recurring schedule generation, automated FIFO waitlists, Cloudinary media processing, and 5 dedicated role-based portals (Super Admin, Gym Owner, Trainer, Member, and Public Marketing).",
+    keyFeatures: [
+      "Strict multi-tenant architecture isolating gym organizations, branch facilities, and studios",
+      "Concurrency-safe booking engine using database row-level locking (`SELECT ... FOR UPDATE`) to prevent race conditions and overbooking",
+      "Automated FIFO waitlist pipeline with instant seat promotion upon reservation cancellations",
+      "5 isolated role-based portals: Public Marketing, Member Bookings, Operations Dashboard, Trainer Workspace, and Super Admin Console",
+      "Modular NestJS backend architecture with JWT dual-token rotation, HTTP-Only cookies, and granular RBAC guards",
+      "Modern Next.js 14 App Router frontend featuring athletic dark-glassmorphism design and Redux Toolkit state caching",
+      "Interactive OpenAPI 3.0 / Swagger documentation with live request testing and Bearer authorization at /api/docs",
+      "Cloudinary CDN media integration with server-side Multer upload streams for gym branding, class covers, and trainer profiles",
+      "Automated recurring schedule rule generator with 30-day projection and room conflict detection",
+      "Neon Serverless PostgreSQL database with automated Prisma schema migrations and multi-tenant seed orchestration",
+    ],
+    tags: [
+      "Next.js 14",
+      "NestJS",
+      "TypeScript",
+      "Neon PostgreSQL",
+      "Prisma ORM",
+      "Tailwind CSS",
+      "Redux Toolkit",
+      "Swagger / OpenAPI",
+      "Cloudinary",
+      "Multi-Tenant SaaS",
+      "Vercel",
+      "Render",
+      "Fullstack",
+    ],
+    codeUrl: "https://github.com/Ramjanict/GymFlow",
+    demoUrl: "https://gymflow-latest.vercel.app/",
+    timeline: "2024 – 2026",
+    role: "Fullstack Developer",
   },
   {
     slug: "voltix-electromart",
