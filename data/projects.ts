@@ -1,8 +1,22 @@
+export const CLIENT_PROJECT_CATEGORIES = [
+  "All Projects",
+  "AI & Automation",
+  "Healthcare",
+  "Transportation",
+  "E-commerce",
+  "Energy",
+  "SaaS",
+  "Management",
+  "Events",
+] as const;
+
+export type ClientProjectCategory = (typeof CLIENT_PROJECT_CATEGORIES)[number];
+
 export interface ClientProject {
   slug: string;
   title: string;
   tagline: string;
-  category: string;
+  category: ClientProjectCategory;
   status: "Ongoing" | "Completed" | "Upcoming";
   image: string;
   images?: string[];
@@ -21,11 +35,23 @@ export interface ClientProject {
   role: string;
   teamMembers: { name: string; role: string }[];
 }
+export const LEARNING_PROJECT_CATEGORIES = [
+  "All Projects",
+  "Visualization",
+  "E-commerce",
+  "Collaboration",
+  "Media",
+  "Management",
+  "Healthcare",
+] as const;
+
+export type LearningProjectCategory =
+  (typeof LEARNING_PROJECT_CATEGORIES)[number];
 
 export interface LearningProject {
   slug: string;
   title: string;
-  category: "React.js" | "Fullstack" | "Next.js" | "MERN";
+  category: LearningProjectCategory;
   image: string;
   images?: string[];
   description: string;
@@ -46,7 +72,7 @@ export const CLIENT_PROJECTS: ClientProject[] = [
     title: "Eventiq Event OS",
     tagline:
       "Enterprise Multi-Role Event Management & Turnstile Operating System",
-    category: "Enterprise SaaS & Event Tech",
+    category: "Events",
     status: "Completed",
     image:
       "https://raw.githubusercontent.com/Ramjanict/Eventiq/main/frontend/public/images/events/conference-keynote.jpg",
@@ -62,7 +88,7 @@ export const CLIENT_PROJECTS: ClientProject[] = [
     overview:
       "Eventiq Event OS is a comprehensive event operations ecosystem unifying 6 dedicated user roles into a single cohesive platform. It bridges public attendee discovery and multi-tier checkout with complex behind-the-scenes event logistics — including sub-second turnstile QR scanning with offline service worker fallback, interactive banquet table floorplan management, multi-gateway payments (Flutterwave), omnichannel messaging (WhatsApp Cloud API, Twilio, Resend), and multilingual voice RSVP.",
     developersNote:
-      "Architected and engineered the full-stack monorepo from scratch. Built the modern Next.js 15 frontend with React 19, TypeScript, Tailwind CSS, and Redux Toolkit / RTK Query with automated role-based routing guards. Engineered the robust NestJS 10 backend modular monolith with 15 domain modules, Prisma ORM with connection pooling to Neon Serverless PostgreSQL, Passport JWT authentication with refresh token rotation, offline PWA turnstile scanning engine with IndexedDB sync, and comprehensive Swagger OpenAPI documentation.",
+      "Architected and engineered the full-stack monorepo from scratch. Built the modern Next.js 16 frontend with React 19, TypeScript, Tailwind CSS, and Redux Toolkit / RTK Query with automated role-based routing guards. Engineered the robust NestJS 10 backend modular monolith with 15 domain modules, Prisma ORM with connection pooling to Neon Serverless PostgreSQL, Passport JWT authentication with refresh token rotation, offline PWA turnstile scanning engine with IndexedDB sync, and comprehensive Swagger OpenAPI documentation.",
     keyFeatures: [
       "Universal Multi-Role Access Control across 6 dedicated dashboards (Admin, Individual, Agency, Venue, Gate Staff, Guest)",
       "Sub-second turnstile camera QR code scanner with offline PWA caching (sw-gate.js) and duplicate check-in detection",
@@ -76,7 +102,7 @@ export const CLIENT_PROJECTS: ClientProject[] = [
       "Real-time platform telemetry, revenue GMV analytics, and KYC organizer approval workflows",
     ],
     deliverables: [
-      "Full-stack monorepo architecture with Next.js 15 (Frontend) and NestJS 10 (Backend)",
+      "Full-stack monorepo architecture with Next.js 16 (Frontend) and NestJS 10 (Backend)",
       "6 role-specific dashboards with automated post-login routing and permissions",
       "High-speed turnstile PWA scanner with offline IndexedDB manifest cache and auto-sync",
       "Complete relational database schema with 25+ Prisma models on Neon Serverless PostgreSQL",
@@ -97,7 +123,7 @@ export const CLIENT_PROJECTS: ClientProject[] = [
       "Self-serve sponsor and exhibitor lead capture portal with instant CRM export",
     ],
     tags: [
-      "Next.js 15",
+      "Next.js 16",
       "React 19",
       "NestJS 10",
       "TypeScript",
@@ -122,7 +148,7 @@ export const CLIENT_PROJECTS: ClientProject[] = [
     title: "ClipStudio Pro",
     tagline:
       "Cloud & In-Browser Video Editing Suite with Distributed Render Cluster",
-    category: "Video Engineering & Cloud SaaS",
+    category: "SaaS",
     status: "Completed",
     image:
       "https://raw.githubusercontent.com/Ramjanict/clipstudio-pro/main/frontend/src/assets/images/color_grading_console.jpg",
@@ -198,7 +224,7 @@ export const CLIENT_PROJECTS: ClientProject[] = [
     slug: "cognisphere-ai",
     title: "Cognisphere AI",
     tagline: "Unified Multi-Model AI Co-Pilot & Synthesis Platform",
-    category: "Artificial Intelligence & SaaS",
+    category: "AI & Automation",
     status: "Completed",
     image:
       "https://raw.githubusercontent.com/Ramjanict/Cognisphere-AI/main/public/images/preview-hero.jpg",
@@ -268,7 +294,7 @@ export const CLIENT_PROJECTS: ClientProject[] = [
     slug: "goautomatemd",
     title: "GoAutomateMD",
     tagline: "Intelligent Healthcare Automation & Agentic AI Platform",
-    category: "HealthTech & Enterprise AI",
+    category: "Healthcare",
     status: "Completed",
     image:
       "https://raw.githubusercontent.com/Ramjanict/goautomatemd-platform/main/public/images/healthcare-ai-dashboard.svg",
@@ -336,7 +362,7 @@ export const CLIENT_PROJECTS: ClientProject[] = [
     slug: "areese",
     title: "Areese (Don't Forget)",
     tagline: "Intelligent Appointment & Team Operations SaaS",
-    category: "SaaS & Productivity",
+    category: "Management",
     status: "Completed",
     image:
       "https://raw.githubusercontent.com/Ramjanict/areese-frontend/main/src/assets/images/dashboard-preview.jpg",
@@ -402,7 +428,7 @@ export const CLIENT_PROJECTS: ClientProject[] = [
     slug: "ecommerce-kicks",
     title: "KICKS — Sneaker Hyperstore",
     tagline: "High-Performance Sneaker & Streetwear E-Commerce Platform",
-    category: "E-Commerce & Retail",
+    category: "E-commerce",
     status: "Completed",
     image:
       "https://raw.githubusercontent.com/Ramjanict/ecommerce-kicks/main/src/assets/images/product11.jpg",
@@ -470,7 +496,7 @@ export const CLIENT_PROJECTS: ClientProject[] = [
     slug: "edward-moll",
     title: "Edward Moll (AAAAAffordable Moving)",
     tagline: "Full-Stack Relocation & Moving Logistics Management Platform",
-    category: "Logistics & Enterprise Web",
+    category: "Transportation",
     status: "Completed",
     image:
       "https://raw.githubusercontent.com/Ramjanict/edwardmoll-frontend/main/src/assets/images/moving-truck-fleet.jpg",
@@ -544,7 +570,7 @@ export const CLIENT_PROJECTS: ClientProject[] = [
     slug: "energhx",
     title: "ENERGHX™ (EnerghxPlus)",
     tagline: "Net-Zero Energy Management & Clean-Tech Engineering SaaS",
-    category: "CleanTech & Energy SaaS",
+    category: "Energy",
     status: "Completed",
     image:
       "https://raw.githubusercontent.com/Ramjanict/ENERGHX-/main/public/images/smart-energy-dashboard.jpg",
@@ -619,7 +645,7 @@ export const CLIENT_PROJECTS: ClientProject[] = [
     slug: "vibecheck",
     title: "VibeCheck",
     tagline: "Live DJ Booking & Nightlife Venue Management SaaS",
-    category: "Entertainment & Event Management SaaS",
+    category: "Management",
     status: "Completed",
     image:
       "https://raw.githubusercontent.com/Ramjanict/hussshehata/main/public/images/vibecheck-hero-banner.jpg",
@@ -685,7 +711,7 @@ export const CLIENT_PROJECTS: ClientProject[] = [
     slug: "vitalis",
     title: "Vitalis Health",
     tagline: "AI-Powered Health & Wellness Admin Dashboard",
-    category: "Healthcare & AI SaaS",
+    category: "Management",
     status: "Completed",
     image:
       "https://raw.githubusercontent.com/Ramjanict/Vitalis-Health/main/public/images/dashboard-hero.jpg",
@@ -752,7 +778,7 @@ export const CLIENT_PROJECTS: ClientProject[] = [
     slug: "nxdi",
     title: "NXDI",
     tagline: "Intelligent Processes & Workflow Automation",
-    category: "Digital Transformation & Operations",
+    category: "AI & Automation",
     status: "Completed",
     image: `https://raw.githubusercontent.com/Ramjanict/NXDI-Digital-Process-Intelligence/main/public/assets/Images/digital_transformation_future.png`,
     images: [
@@ -814,7 +840,7 @@ export const CLIENT_PROJECTS: ClientProject[] = [
     slug: "folio",
     title: "Folio",
     tagline: "A lending library for readers, authors, and admins",
-    category: "Web Application",
+    category: "Management",
     status: "Completed",
     image:
       "https://raw.githubusercontent.com/Ramjanict/Folio/main/assets/images/folio-catalog.jpg",
@@ -887,7 +913,7 @@ export const LEARNING_PROJECTS: LearningProject[] = [
   {
     slug: "block-graph",
     title: "NodeFlow – Block Graph Builder",
-    category: "React.js",
+    category: "Visualization",
     image:
       "https://raw.githubusercontent.com/Ramjanict/Block-Graph/main/src/assets/nodeflow_banner_hero_1791092084963.jpg",
     images: [
@@ -929,7 +955,7 @@ export const LEARNING_PROJECTS: LearningProject[] = [
   {
     slug: "relationship-visualizer",
     title: "NodeLink — Real-Time Relationship Graph Visualizer",
-    category: "React.js",
+    category: "Visualization",
     image:
       "https://raw.githubusercontent.com/Ramjanict/Relationship-Visualizer/main/src/assets/images/app_preview_mockup.jpg",
     images: [
@@ -970,7 +996,7 @@ export const LEARNING_PROJECTS: LearningProject[] = [
   {
     slug: "gymflow",
     title: "GymFlow – Enterprise Multi-Tenant Gym Scheduling & Membership SaaS",
-    category: "Next.js",
+    category: "Management",
     image:
       "https://raw.githubusercontent.com/Ramjanict/GymFlow/main/frontend/public/images/gym-interior.jpg",
     images: [
@@ -1019,7 +1045,7 @@ export const LEARNING_PROJECTS: LearningProject[] = [
   {
     slug: "voltix-electromart",
     title: "Voltix ElectroMart – Modern Fullstack E-Commerce Platform",
-    category: "MERN",
+    category: "E-commerce",
     image:
       "https://raw.githubusercontent.com/Ramjanict/Voltix/main/frontend/public/products/headphones-pro.jpg",
     images: [
@@ -1069,7 +1095,7 @@ export const LEARNING_PROJECTS: LearningProject[] = [
   {
     slug: "whiteboard-studio",
     title: "Whiteboard Studio – Real-Time Collaborative Canvas",
-    category: "Next.js",
+    category: "Collaboration",
     image:
       "https://raw.githubusercontent.com/Ramjanict/whiteboard-studio/main/frontend/public/hero-workspace.png",
     images: [
@@ -1114,7 +1140,7 @@ export const LEARNING_PROJECTS: LearningProject[] = [
   {
     slug: "square-video-player",
     title: "Square Video Player",
-    category: "React.js",
+    category: "Media",
     // Primary cover image (uses raw GitHub link so it renders directly in <img> tags)
     image:
       "https://raw.githubusercontent.com/Ramjanict/Square-Video-Player/main/assets/hero-banner.svg",
@@ -1154,7 +1180,7 @@ export const LEARNING_PROJECTS: LearningProject[] = [
   {
     slug: "recursive-partitioner",
     title: "Recursive Partitioner",
-    category: "React.js",
+    category: "Visualization",
     image:
       "https://raw.githubusercontent.com/Ramjanict/Recursive-Partitioner/main/public/screenshots/hero-preview.jpg",
     images: [
@@ -1191,94 +1217,11 @@ export const LEARNING_PROJECTS: LearningProject[] = [
     timeline: "2024",
     role: "Frontend Developer",
   },
-  {
-    slug: "book-management-app",
-    title: "Book Management App",
-    category: "React.js",
-    image: "/assets/Book/book.png",
-    description:
-      "Full-featured book and library management system with catalog filtering, status tracking, and inventory.",
-    overview:
-      "A full-featured book and library management system with catalog filtering, reading status tracking, and inventory management.",
-    keyFeatures: [
-      "Book catalog management",
-      "Reading status tracking",
-      "Search and filtering",
-      "Inventory system",
-    ],
-    tags: ["React.js", "State Management", "Inventory", "Tailwind CSS"],
-    codeUrl: "https://github.com/Ramjanict/Book-management-app",
-    demoUrl: "https://book-management-app-two.vercel.app/",
-    timeline: "2024",
-    role: "Developer",
-  },
-  {
-    slug: "fullstack-ecommerce-mern",
-    title: "Fullstack E-Commerce MERN",
-    category: "MERN",
-    image: "/assets/MERN/home1.png",
-    description:
-      "Comprehensive MERN stack e-commerce web application with product listings, cart, user authentication, and checkout.",
-    overview:
-      "A comprehensive full-stack e-commerce application built with the MERN stack featuring product catalog, cart management, user authentication, and checkout flow.",
-    keyFeatures: [
-      "Full product catalog with categories",
-      "Shopping cart and checkout",
-      "User authentication and profiles",
-      "Order management system",
-    ],
-    tags: ["MongoDB", "Express.js", "React.js", "Node.js", "Redux"],
-    codeUrl: "https://github.com/Ramjanict/Fullstack-Ecommerce-MERN-APP",
-    demoUrl: "https://fullstack-ecommerce-mern-app-usvm.vercel.app/",
-    timeline: "2024",
-    role: "Full Stack Developer",
-  },
-  {
-    slug: "room-booking-system",
-    title: "Room Booking System",
-    category: "MERN",
-    image: "/assets/images/5.png",
-    description:
-      "Room booking, availability scheduler, and property reservation management platform.",
-    overview:
-      "A room booking and availability scheduler platform for property reservation management with calendar-based scheduling.",
-    keyFeatures: [
-      "Room availability calendar",
-      "Booking and reservation system",
-      "User authentication",
-      "Admin management panel",
-    ],
-    tags: ["MERN Stack", "Booking Engine", "Calendar", "REST API"],
-    codeUrl: "https://github.com/Ramjanict/Room-Booking-System",
-    demoUrl: "https://room-book-front.vercel.app/",
-    timeline: "2024",
-    role: "Full Stack Developer",
-  },
-  {
-    slug: "my-portfolio",
-    title: "My Portfolio",
-    category: "Next.js",
-    image: "/assets/images/homepng.png",
-    description:
-      "Personal portfolio website engineered with Next.js 16, TypeScript, Tailwind CSS v4, and Framer Motion.",
-    overview:
-      "Personal portfolio website built with Next.js 16, TypeScript, Tailwind CSS v4, and Framer Motion with animated interactions and responsive design.",
-    keyFeatures: [
-      "Next.js 16 with App Router",
-      "Framer Motion animations",
-      "Dark/Light mode",
-      "Responsive design",
-    ],
-    tags: ["Next.js 16", "TypeScript", "Tailwind CSS v4", "Framer Motion"],
-    codeUrl: "https://github.com/Ramjanict",
-    demoUrl: "https://mdramjanali.com",
-    timeline: "2025",
-    role: "Developer",
-  },
+
   {
     slug: "lumina-clinic",
     title: "Lumina Clinic",
-    category: "Next.js",
+    category: "Healthcare",
     image:
       "https://raw.githubusercontent.com/Ramjanict/Lumina-Clinic/main/frontend/public/doctor-1.jpg",
     images: [
@@ -1303,7 +1246,7 @@ export const LEARNING_PROJECTS: LearningProject[] = [
       "Interactive Swagger (OpenAPI) documentation allowing live API testing with Bearer JWT tokens",
     ],
     tags: [
-      "Next.js 15",
+      "Next.js 16",
       "React 19",
       "TypeScript",
       "Tailwind CSS",

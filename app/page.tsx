@@ -1,5 +1,4 @@
 import AboutSection from "@/components/sections/home/AboutSection";
-import BlogSection from "@/components/sections/home/BlogSection";
 import Hero from "@/components/sections/home/Hero";
 import ProjectsSection from "@/components/sections/home/ProjectsSection";
 import TestimonialsSection from "@/components/sections/home/TestimonialsSection";
@@ -12,7 +11,6 @@ export default function Home() {
       <Container>
         <AboutSection />
         <ProjectsSection />
-        <BlogSection />
         <TestimonialsSection />
       </Container>
     </main>

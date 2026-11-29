@@ -1,23 +1,18 @@
 "use client";
 
-import { LEARNING_PROJECTS } from "@/data/projects";
+import {
+  LEARNING_PROJECT_CATEGORIES,
+  LEARNING_PROJECTS,
+  LearningProjectCategory,
+} from "@/data/projects";
 import Image from "next/image";
 import Link from "next/link";
 import { useState } from "react";
 import CategoryButton from "../shared/CategoryButton";
 
-type LearningCategory = "All Projects" | "React.js" | "MERN" | "Next.js";
-
-const CATEGORIES: LearningCategory[] = [
-  "All Projects",
-  "React.js",
-  "MERN",
-  "Next.js",
-];
-
 export default function LearningProjectsList() {
   const [selectedCategory, setSelectedCategory] =
-    useState<LearningCategory>("All Projects");
+    useState<LearningProjectCategory>("All Projects");
 
   const filteredProjects =
     selectedCategory === "All Projects"
@@ -28,7 +23,7 @@ export default function LearningProjectsList() {
     <div>
       {/* Filter Pills */}
       <div className="flex flex-wrap items-center justify-center gap-2 mb-10">
-        {CATEGORIES.map((cat) => (
+        {LEARNING_PROJECT_CATEGORIES.map((cat) => (
           <CategoryButton
             key={cat}
             category={cat}

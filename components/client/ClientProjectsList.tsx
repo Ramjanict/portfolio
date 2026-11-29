@@ -1,31 +1,18 @@
 "use client";
 
-import { CLIENT_PROJECTS } from "@/data/projects";
+import {
+  CLIENT_PROJECT_CATEGORIES,
+  CLIENT_PROJECTS,
+  ClientProjectCategory,
+} from "@/data/projects";
 import Image from "next/image";
 import Link from "next/link";
 import { useState } from "react";
 import CategoryButton from "../shared/CategoryButton";
 
-type ProjectCategory =
-  | "All Projects"
-  | "AI & Automation"
-  | "Healthcare"
-  | "Transportation"
-  | "Ecommerce"
-  | "SaaS";
-
-const CATEGORIES: ProjectCategory[] = [
-  "All Projects",
-  "AI & Automation",
-  "Healthcare",
-  "Transportation",
-  "Ecommerce",
-  "SaaS",
-];
-
 export default function ClientProjectsList() {
   const [activeCategory, setActiveCategory] =
-    useState<ProjectCategory>("All Projects");
+    useState<ClientProjectCategory>("All Projects");
 
   const filtered =
     activeCategory === "All Projects"
@@ -36,7 +23,7 @@ export default function ClientProjectsList() {
     <div>
       {/* Category Filter Tabs */}
       <div className="flex flex-wrap items-center justify-center gap-2 mb-10">
-        {CATEGORIES.map((cat) => (
+        {CLIENT_PROJECT_CATEGORIES.map((cat) => (
           <CategoryButton
             key={cat}
             category={cat}

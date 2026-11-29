@@ -9,8 +9,7 @@ import Container from "../shared/Container";
 const QUICK_LINKS = [
   { name: "About", href: "/#about" },
   { name: "Projects", href: "/projects" },
-  { name: "Services", href: "/#services" },
-  { name: "Blog", href: "/blog" },
+  { name: "Tool", href: "/tools" },
   { name: "Contact", href: "/contact" },
 ];
 
@@ -166,11 +165,11 @@ export default function Footer() {
         </div>
 
         {/* Giant Bottom Email Watermark */}
-        {/* <div className="w-full text-center pt-8 pb-4 overflow-hidden select-none pointer-events-none">
-          <h1 className="text-3xl sm:text-5xl md:text-7xl lg:text-8xl xl:text-9xl font-extrabold text-[#FF7A66]/15 dark:text-[#FF7A66]/10 tracking-tight lowercase">
+        <div className="w-full text-center pt-8 pb-4 overflow-hidden select-none pointer-events-none">
+          <h1 className="text-3xl sm:text-5xl md:text-7xl lg:text-8xl font-extrabold text-[#FF7A66]/15 dark:text-[#FF7A66]/10 tracking-tight lowercase">
             mdramjan.ict@gmail.com
           </h1>
-        </div> */}
+        </div>
       </Container>
     </footer>
   );

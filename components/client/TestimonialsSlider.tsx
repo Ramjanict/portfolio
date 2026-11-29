@@ -14,48 +14,47 @@ export interface Testimonial {
 const TESTIMONIALS: Testimonial[] = [
   {
     id: 1,
-    name: "Vikash Vis",
-    role: "UX Designer",
-    avatar:
-      "https://images.unsplash.com/photo-1539571696357-5a69c17a67c6?w=150&auto=format&fit=crop&q=80",
+    name: "Dr. Ogedengbe E.O.B.",
+    role: "CFD,ENERGHX",
+    avatar: "https://energhx.com/images/includes/member1.jpg",
     quote:
       "Hiring Md Ramjan Ali for web development was the best decision we made! Their clean code and intuitive designs significantly improved user experience. Definitely our go-to developer from now on!",
   },
   {
     id: 2,
-    name: "David Patel",
-    role: "CEO, Tech Innovations",
+    name: "Franchys",
+    role: "Client, Franchys",
     avatar:
-      "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=150&auto=format&fit=crop&q=80",
+      "https://res.cloudinary.com/sbvsovqw/image/upload/v1791298138/profiles/bzlaog5e4astcpkuepoz.png",
     quote:
-      "Md Ramjan Ali is a fantastic developer! They revamped our outdated website with modern technologies, ensuring a seamless and optimized experience for users.",
+      "Md Ramjan Ali is a skilled full-stack developer who transformed our outdated website into a modern, responsive, and user-friendly experience. Great communication, attention to detail, and excellent work. Highly recommended!",
   },
   {
     id: 3,
-    name: "Sophia Reynolds",
-    role: "Marketing Manager",
+    name: "Dr.yousif.sharaf",
+    role: "Project Owner,zyura",
     avatar:
-      "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=150&auto=format&fit=crop&q=80",
+      "https://static.medsynapse.app/resources/hcps/images/345/196707a1-be25-4d54-969c-076e8b5b5b03_25.jpg",
     quote:
-      "Working with Md Ramjan Ali was an absolute pleasure! Their attention to detail and proactive communication made our project run smoothly from start to finish. Highly recommend!",
+      "Md Ramjan Ali delivered excellent work with great professionalism and technical expertise. His dedication and problem-solving skills made the entire development process smooth and efficient. Truly recommended!",
   },
   {
     id: 4,
-    name: "Neha R.",
-    role: "Product Manager",
+    name: "Jagbasrai",
+    role: "Client, GoAutomateMD",
     avatar:
-      "https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=150&auto=format&fit=crop&q=80",
+      "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRLAXTGAIUpu4ED7LwiHj_M-qBioP5BRDQ7zTrHPom-3A&s=10",
     quote:
-      "Collaborating with Md Ramjan Ali was seamless and productive. Their ability to handle tight deadlines without compromising quality was truly impressive.",
+      "Ramjan was great to work with. He understood what I needed, delivered on time, and made the whole process easy. Would definitely work with him again!",
   },
   {
     id: 5,
-    name: "Rohit Sharma",
-    role: "Startup Founder",
+    name: "Areese",
+    role: "Client, GetDontForget ",
     avatar:
-      "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=150&auto=format&fit=crop&q=80",
+      "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSPEUczER_pmHflOVAthU7BNc4YxGXl1y6T8icahkSTlw&s",
     quote:
-      "Md Ramjan Ali delivered exceptional results for our startup mobile app. The app is user-friendly, robust, and exactly what we needed to scale our business. Highly impressed!",
+      "Ramjan did a great job bringing our app idea to life. He was easy to work with, understood our needs, and delivered exactly what we were looking for. Really happy with the result!",
   },
 ];
 
