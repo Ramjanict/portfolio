@@ -7,8 +7,9 @@ import Image from "next/image";
 import Link from "next/link";
 
 const FEATURED_PROJECTS = [
-  CLIENT_PROJECTS.find((p) => p.slug === "areese") || CLIENT_PROJECTS[0],
-  CLIENT_PROJECTS.find((p) => p.slug === "goautomatemd") || CLIENT_PROJECTS[1],
+  CLIENT_PROJECTS.find((p) => p.slug === "eventiq") || CLIENT_PROJECTS[0],
+  CLIENT_PROJECTS.find((p) => p.slug === "clipstudio-pro") ||
+    CLIENT_PROJECTS[1],
 ].filter(Boolean);
 
 export default function ProjectsSection() {

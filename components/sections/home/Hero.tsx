@@ -15,7 +15,7 @@ interface HeroProps {
 export default function Hero({
   yearsExperience = 2,
   happyClients = 18,
-  finishedProjects = 38,
+  finishedProjects = 30,
 }: HeroProps) {
   return (
     <section className="relative w-full overflow-hidden  bg-[#FEF9F5] dark:bg-background transition-colors">
@@ -26,17 +26,18 @@ export default function Hero({
             <div className="lg:col-span-7">
               <div className="inline-flex items-center gap-2 mb-4">
                 <p className="text-main text-xs sm:text-sm font-bold tracking-[0.25em] uppercase">
-                  FULL STACK ENGINEER
+                  FULL STACK DEVELOPER
                 </p>
               </div>
               <TypewriterHeading />
 
               <p className="text-muted-foreground text-sm sm:text-base leading-relaxed mb-8 max-w-xl">
-                Full Stack Engineer with <ExperienceBadge /> Experienced in
-                architecting complex systems (backend, mobile, web) at
-                growth-stage startups. Owning features from design through
-                deployment with proven ability to deliver reliable, scalable
-                infrastructure.
+                Full Stack Developer with <ExperienceBadge /> Skilled in
+                building production web applications with React, Next.js,
+                TypeScript, Node.js, NestJS and PostgreSQL. Delivered 30+
+                applications, including a Learning Management System (LMS) with
+                role-based access control and real-time data synchronization,
+                from design through Docker-based deployment on Linux and Nginx.
               </p>
 
               <div className="flex flex-wrap items-center gap-4 mb-10">
