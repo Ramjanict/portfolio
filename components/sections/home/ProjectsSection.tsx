@@ -10,20 +10,20 @@ const FEATURED_PROJECTS = [
   CLIENT_PROJECTS.find((p) => p.slug === "eventiq") || CLIENT_PROJECTS[0],
   CLIENT_PROJECTS.find((p) => p.slug === "clipstudio-pro") ||
     CLIENT_PROJECTS[1],
+  CLIENT_PROJECTS.find((p) => p.slug === "folio") || CLIENT_PROJECTS[2],
 ].filter(Boolean);
 
 export default function ProjectsSection() {
   return (
     <section id="projects" className="w-full  bg-background">
       <CommonSpace>
-        <div className="grid lg:grid-cols-2 gap-10 items-start">
-          <div className="flex flex-col gap-6">
+        <div className="flex flex-col gap-10">
+          <div className="flex flex-col justify-center items-center gap-6 w-full">
             <CommonHeader
               title="Latest Projects"
-              description="  Discover My Latest Projects: Take a tour of my production-ready
-              applications. From interactive React & Next.js user interfaces to
-              scalable Node.js/NestJS backends with PostgreSQL and Docker, see
-              how modern full-stack development solves real-world challenges."
+              description="A showcase of recent work spanning real-time collaborative tools, role-based full-stack platforms, and scalable web applications built with React, Next.js, NestJS and PostgreSQL"
+              descriptionClass="max-w-[700px] mx-auto text-center"
+              parentClass="w-full flex flex-col justify-center  items-center gap-2"
             />
 
             <ActionButton
@@ -36,7 +36,7 @@ export default function ProjectsSection() {
             </ActionButton>
           </div>
 
-          <div className=" grid sm:grid-cols-2 gap-6">
+          <div className=" grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-6">
             {FEATURED_PROJECTS.map((proj, idx) => (
               <div
                 key={idx}
