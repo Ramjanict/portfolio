@@ -7,16 +7,20 @@ interface Props {
   className?: string;
   title?: string;
   description?: string;
+  parentClass?: string;
+  descriptionClass?: string;
 }
 
 const CommonHeader: React.FC<Props> = ({
   className = "",
   title,
   description,
+  parentClass,
+  descriptionClass,
 }) => {
   return (
-    <div>
-      <div className={`flex items-center gap-1.5 ${className}`}>
+    <div className={parentClass}>
+      <div className={`flex items-center gap-1.5 ${className} w`}>
         <span
           aria-hidden="true"
           className="relative inline-block size-6 shrink-0"
@@ -26,13 +30,15 @@ const CommonHeader: React.FC<Props> = ({
         </span>
 
         {title && (
-          <h3 className="text-4xl font-bold dark:text-foreground  text-[#1f1f33]">
+          <h3 className="text-2xl sm:text-3xl  md:text-4xl font-bold dark:text-foreground  text-[#1f1f33]">
             {title}
           </h3>
         )}
       </div>
       {description && (
-        <p className="text-sm sm:text-lg text-muted-foreground mt-2">
+        <p
+          className={`${descriptionClass} text-sm sm:text-lg text-muted-foreground mt-2`}
+        >
           {description}
         </p>
       )}

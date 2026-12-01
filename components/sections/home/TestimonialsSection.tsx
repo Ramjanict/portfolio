@@ -7,7 +7,7 @@ export default function TestimonialsSection() {
     <section className="w-full bg-background transition-colors py-4">
       <CommonSpace>
         {/* Header centered */}
-        <div className="flex justify-center mb-10 text-center">
+        <div className="flex justify-center sm:mb-10 text-center">
           <CommonHeader title="What Our Clients Say" />
         </div>
 

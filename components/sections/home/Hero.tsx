@@ -48,8 +48,8 @@ export default function Hero({
                   Contact me
                 </ActionButton>
                 <ActionButton
-                  href="/resume_ramjan.pdf"
-                  download="Md_Ramjan_Ali_Resume.pdf"
+                  href="/MD_RAMJAN_ALI_CV.pdf"
+                  download="MD_RAMJAN_ALI_CV.pdf"
                   variant="secondary"
                   icon={<Download className="h-4 w-4" />}
                 >
