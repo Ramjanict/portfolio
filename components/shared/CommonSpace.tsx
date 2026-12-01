@@ -7,7 +7,9 @@ const CommonSpace: React.FC<CommonSpaceProps> = ({
   children,
 }) => {
   return (
-    <div className={isBottom ? "pb-16" : "py-16 md:py-24"}>{children}</div>
+    <div className={isBottom ? "py-5  sm:pb-16" : "py-5 sm:py-16 md:py-24"}>
+      {children}
+    </div>
   );
 };
 

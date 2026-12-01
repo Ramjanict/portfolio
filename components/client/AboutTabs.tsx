@@ -235,7 +235,7 @@ export default function AboutTabs() {
                   {EXPERIENCES.map((exp, idx) => (
                     <div key={idx} className="group">
                       {exp.logo && (
-                        <div className="relative mb-3 h-8 w-30 overflow-hidden rounded-xl ">
+                        <div className="relative mb-3 h-8 w-30 overflow-hidden dark:rounded-xl dark:bg-white p-2">
                           <Image src={exp.logo} alt={`${exp.company} logo`} />
                         </div>
                       )}
